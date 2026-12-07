@@ -59,6 +59,28 @@ const Work: NextPage = () => {
         <div className={styles.workWrapper} id="work-wrapper">
           <div id="current">
             <div className={styles.pointer}></div>
+            <h3>Senior Software Engineer</h3>
+            <a
+              className={styles.orgLink}
+              href="https://smallcase.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              CASE Platforms (smallcase)
+            </a>
+            <ul>
+              <li>Built Wealth Wraps on Wealth Office</li>
+              <li>Built Family Accounts on Wealth Office</li>
+            </ul>
+            <Github
+              style={{ marginTop: 12 }}
+              asLink
+              href="https://github.com/akul-smallcase"
+            />
+            <br />
+            <small>(Sept 2026 - Present)</small>
+          </div>
+          <div id="current">
             <h3>Software Engineer II - Fullstack</h3>
             <a
               className={styles.orgLink}
@@ -70,7 +92,8 @@ const Work: NextPage = () => {
             </a>
             <ul>
               <li>
-                Building wealth management tech aka &ldquo;Wealth Office&rdquo;
+                Was part of building wealth management tech aka &ldquo;Wealth
+                Office&rdquo;
               </li>
               <li>
                 Worked on <strong>smallcase naming framework</strong> changes
@@ -106,7 +129,7 @@ const Work: NextPage = () => {
               href="https://github.com/akul-smallcase"
             />
             <br />
-            <small>(April 2024 - Present)</small>
+            <small>(April 2024 - Sept 2026)</small>
           </div>
 
           <div>
